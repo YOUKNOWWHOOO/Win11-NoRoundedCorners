@@ -1,0 +1,11 @@
+# Windows
+Thumbs.db
+Desktop.ini
+*.swp
+
+# Temp verification files
+_*.ps1
+_*.bat
+
+# Project artifacts
+checklist.md
